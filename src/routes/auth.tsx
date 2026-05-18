@@ -11,7 +11,6 @@ import { Card } from "@/components/ui/card";
 import { toast } from "sonner";
 import { ArrowLeft, Shield, User } from "lucide-react";
 import { api } from "@/lib/api";
-import { useNavigate } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/auth")({
   validateSearch: (search: Record<string, unknown>): { mode: "login" | "signup" } => ({
